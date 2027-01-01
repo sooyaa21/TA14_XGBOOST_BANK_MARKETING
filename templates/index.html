@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07101f">
+    <title>BANKVERSE | XGBoost Intelligence</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.160.0/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div id="loading-screen">
+        <div class="loader-logo">B</div>
+        <h2>BANKVERSE</h2>
+        <p>Menyiapkan dunia perbankan digital...</p>
+        <div class="loading-line"><span></span></div>
+    </div>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div id="scene-container"></div>
+
+    <div class="interface">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-symbol">B</div>
+                <div>
+                    <h1>BANKVERSE</h1>
+                    <span>XGBOOST INTELLIGENCE</span>
+                </div>
+            </div>
+
+            <div class="system-status">
+                <span class="status-dot"></span>
+                SISTEM AI AKTIF
+            </div>
+        </header>
+
+        <main>
+            <!-- HALAMAN PEMBUKA -->
+            <section id="intro" class="screen active">
+                <div class="intro-content">
+                    <div class="eyebrow">
+                        <span></span> MASA DEPAN PERBANKAN DIGITAL
+                    </div>
+
+                    <h1>Banking Beyond<br><span>Imagination.</span></h1>
+
+                    <p>
+                        Jelajahi pusat perbankan digital yang menggunakan
+                        kecerdasan buatan untuk menganalisis dan memprediksi
+                        kemungkinan nasabah berlangganan deposito.
+                    </p>
+
+                    <button id="enterBank" class="primary-button">
+                        MASUK KE BANK <span>↗</span>
+                    </button>
+
+                    <div class="intro-meta">
+                        <span>POWERED BY XGBOOST</span>
+                        <span>•</span>
+                        <span>AI CUSTOMER ANALYTICS</span>
+                    </div>
+                </div>
+
+                <!-- EMBLEM GEDUNG BANK STATIS -->
+                <div class="intro-decoration">
+                    <div class="bank-emblem">
+                        <div class="bank-roof"></div>
+                        <div class="bank-top-line"></div>
+                        <div class="bank-columns">
+                            <span></span><span></span>
+                            <span></span><span></span>
+                        </div>
+                        <div class="bank-base"></div>
+                        <div class="bank-bottom"></div>
+                    </div>
+                    <div class="bank-caption">DIGITAL BANKING</div>
+                    <div class="bank-caption-small">
+                        TRUST • SECURITY • INTELLIGENCE
+                    </div>
+                </div>
+            </section>
+
+            <!-- LOBBY -->
+            <section id="lobby" class="screen">
+                <div class="lobby-content">
+                    <div class="eyebrow"><span></span> BANKVERSE MAIN LOBBY</div>
+                    <h1>Selamat Datang di<br><span>BankVerse.</span></h1>
+
+                    <p>
+                        Selamat datang. Saya asisten virtual BankVerse.
+                        Silakan pilih layanan yang ingin kamu kunjungi
+                        untuk mengenal sistem prediksi deposito kami.
+                    </p>
+
+                    <div class="receptionist">
+                        <div class="reception-avatar">
+                            <div class="avatar-head"></div>
+                            <div class="avatar-body"></div>
+                            <div class="avatar-glow"></div>
+                        </div>
+                        <div>
+                            <strong>AVA</strong>
+                            <span>Virtual Bank Assistant</span>
+                        </div>
+                        <span class="online-indicator"></span>
+                    </div>
+
+                    <button id="exploreServices" class="primary-button">
+                        JELAJAHI LAYANAN <span>↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- PILIHAN LAYANAN -->
+            <section id="services" class="screen">
+                <div class="section-heading">
+                    <div class="eyebrow">
+                        <span></span> BANKVERSE DIGITAL FACILITIES
+                    </div>
+                    <h1>Pilih <span>Layanan.</span></h1>
+                    <p>
+                        Setiap ruangan memiliki fitur berbeda.
+                        Pilih layanan untuk mulai menjelajahi sistem.
+                    </p>
+                </div>
+
+                <div class="service-grid">
+                    <button class="service-card" data-room="prediction">
+                        <div class="service-icon">✦</div>
+                        <span class="service-number">01 / AI SERVICE</span>
+                        <h3>Prediksi Nasabah</h3>
+                        <p>
+                            Cari tahu kemungkinan nasabah berlangganan
+                            deposito melalui model XGBoost.
+                        </p>
+                        <span class="service-link">BUKA RUANGAN ↗</span>
+                    </button>
+
+                    <button class="service-card" data-room="analytics">
+                        <div class="service-icon">◈</div>
+                        <span class="service-number">02 / DATA CENTER</span>
+                        <h3>Pusat Data</h3>
+                        <p>
+                            Lihat jumlah data, perbandingan nasabah,
+                            dan grafik hasil analisis.
+                        </p>
+                        <span class="service-link">BUKA RUANGAN ↗</span>
+                    </button>
+
+                    <button class="service-card" data-room="intelligence">
+                        <div class="service-icon">◎</div>
+                        <span class="service-number">03 / AI CENTER</span>
+                        <h3>Performa AI</h3>
+                        <p>
+                            Pelajari tingkat ketepatan dan kemampuan
+                            model dalam melakukan prediksi.
+                        </p>
+                        <span class="service-link">BUKA RUANGAN ↗</span>
+                    </button>
+
+                    <button class="service-card" data-room="laboratory">
+                        <div class="service-icon">⌘</div>
+                        <span class="service-number">04 / MODEL LAB</span>
+                        <h3>Laboratorium Model</h3>
+                        <p>
+                            Lihat faktor yang berpengaruh dan
+                            perbandingan pengujian model.
+                        </p>
+                        <span class="service-link">BUKA RUANGAN ↗</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ISI RUANGAN DIBUAT OLEH JAVASCRIPT -->
+            <section id="room" class="screen">
+                <div id="room-content"></div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <span>BANKVERSE © 2027</span>
+            <span>INTELLIGENCE FOR BETTER BANKING</span>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
