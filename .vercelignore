@@ -1,0 +1,10 @@
+
+*.ipynb
+**/*.ipynb
+.git/
+__pycache__/
+.venv/
+venv/
+*.csv
+*.data
+*.zip
